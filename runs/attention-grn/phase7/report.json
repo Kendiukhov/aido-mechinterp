@@ -1,0 +1,76 @@
+{
+  "n_layers": 18,
+  "peak_layer_per_reference": [
+    {
+      "reference": "DoRothEA_ABC",
+      "layer": 16,
+      "n_pairs_in_grid": 764,
+      "auroc_attn": 0.6298819443950966,
+      "auroc_corr": 0.5211903880054702
+    },
+    {
+      "reference": "DoRothEA_A_only",
+      "layer": 8,
+      "n_pairs_in_grid": 212,
+      "auroc_attn": 0.6617705172336397,
+      "auroc_corr": 0.5046492770720623
+    },
+    {
+      "reference": "OmniPath_interactions",
+      "layer": 16,
+      "n_pairs_in_grid": 1656,
+      "auroc_attn": 0.5798112538156015,
+      "auroc_corr": 0.5305921866024516
+    },
+    {
+      "reference": "OmniPath_intercell_cocategory",
+      "layer": 5,
+      "n_pairs_in_grid": 154,
+      "auroc_attn": 0.7618223407120653,
+      "auroc_corr": 0.5095874860013279
+    },
+    {
+      "reference": "TRRUST",
+      "layer": 13,
+      "n_pairs_in_grid": 202,
+      "auroc_attn": 0.6434791076998895,
+      "auroc_corr": 0.5340461723019982
+    }
+  ],
+  "partial_residualisation_at_L13": {
+    "TRRUST": {
+      "raw_auroc": 0.6434791076998895,
+      "residual_auroc": 0.6429986180886295,
+      "fraction_retained": 0.9966511527778313
+    },
+    "DoRothEA_ABC": {
+      "raw_auroc": 0.6110481143128701,
+      "residual_auroc": 0.6103635102223373,
+      "fraction_retained": 0.993835067846321
+    },
+    "DoRothEA_A_only": {
+      "raw_auroc": 0.6221154278959804,
+      "residual_auroc": 0.6226158323655308,
+      "fraction_retained": 1.0040977989282125
+    },
+    "OmniPath_interactions": {
+      "raw_auroc": 0.5750212903208354,
+      "residual_auroc": 0.5741394529424553,
+      "fraction_retained": 0.9882455050478491
+    },
+    "OmniPath_intercell_cocategory": {
+      "raw_auroc": 0.6203573309975031,
+      "residual_auroc": 0.6197074472107434,
+      "fraction_retained": 0.994600380538738
+    }
+  },
+  "ppi_peak_layer": {
+    "OmniPath_interactions": 16,
+    "OmniPath_intercell_cocategory": 5
+  },
+  "regulatory_peak_layer": {
+    "TRRUST": 13,
+    "DoRothEA_ABC": 16,
+    "DoRothEA_A_only": 8
+  }
+}

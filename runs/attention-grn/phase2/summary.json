@@ -1,0 +1,34 @@
+{
+  "n_rows": 69965,
+  "n_perturbations": 35,
+  "positive_rate": 0.008590009290359465,
+  "primary_layer": 8,
+  "cv_auroc": {
+    "gene_only": 0.8230050865466525,
+    "gene_plus_attention": 0.8236427917255394,
+    "gene_plus_correlation": 0.8224530920466819,
+    "attention_only": 0.7316200278209433,
+    "correlation_only": 0.46745450674754113
+  },
+  "cv_auprc": {
+    "gene_only": 0.05438496906409416,
+    "gene_plus_attention": 0.05487028595207196,
+    "gene_plus_correlation": 0.05889053138123422,
+    "attention_only": 0.020887624813578146,
+    "correlation_only": 0.008818528875890233
+  },
+  "delta_auroc_gene_plus_attention": {
+    "point": 0.0006377051788869492,
+    "ci_95": [
+      -0.0010574976595530805,
+      0.003910035153649011
+    ]
+  },
+  "delta_auroc_gene_plus_correlation": {
+    "point": -0.000551994499970565,
+    "ci_95": [
+      -0.0011350000927516756,
+      -0.00015514857464592449
+    ]
+  }
+}

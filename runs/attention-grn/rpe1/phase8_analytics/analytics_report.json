@@ -1,0 +1,117 @@
+{
+  "context": "RPE1",
+  "phase_8g_trrust_circularity": {
+    "n_pairs_all": 288,
+    "n_pairs_dk": 178,
+    "best_layer_auroc_attn_all_trrust": 0.775569177352297,
+    "best_layer_auroc_attn_dk_trrust": 0.7631256269274768,
+    "delta_dk_minus_all": -0.01244355042482026,
+    "auroc_corr_all_trrust": 0.46703094654065086,
+    "auroc_corr_dk_trrust": 0.49552539076752966
+  },
+  "phase_11_per_tf": [
+    {
+      "tf_class": "housekeeping_or_unknown",
+      "mean": 0.8217165406693444,
+      "median": 0.815494200706001,
+      "std": 0.05965317648372008,
+      "count": 201
+    },
+    {
+      "tf_class": "master_regulator",
+      "mean": 0.8290836807848834,
+      "median": 0.8290836807848834,
+      "std": 0.02619600406145062,
+      "count": 2
+    },
+    {
+      "tf_class": "moderate",
+      "mean": 0.7968723866867369,
+      "median": 0.7968723866867369,
+      "std": NaN,
+      "count": 1
+    },
+    {
+      "tf_class": "signal_responsive",
+      "mean": 0.7706276947017687,
+      "median": 0.7662993762993763,
+      "std": 0.03891174709911393,
+      "count": 3
+    }
+  ],
+  "phase_8f_calibration": {
+    "pred_gene": {
+      "n": 413793,
+      "positive_rate": 0.020297588407730435,
+      "ece_raw": 0.0019875711563461804,
+      "ece_isotonic": 3.0559150818704954e-18,
+      "conformal_coverage": {
+        "alpha_0.05": {
+          "threshold": 0.1569303975948152,
+          "coverage": 0.9500088208355385
+        },
+        "alpha_0.1": {
+          "threshold": 0.06332811733911979,
+          "coverage": 0.9000756416855771
+        },
+        "alpha_0.2": {
+          "threshold": 0.020101498202977887,
+          "coverage": 0.8000787833530292
+        }
+      }
+    },
+    "pred_gene_attn": {
+      "n": 413793,
+      "positive_rate": 0.020297588407730435,
+      "ece_raw": 0.0021290416470491442,
+      "ece_isotonic": 5.0033532948560555e-18,
+      "conformal_coverage": {
+        "alpha_0.05": {
+          "threshold": 0.1501569637204284,
+          "coverage": 0.9499991541664552
+        },
+        "alpha_0.1": {
+          "threshold": 0.05998560115794637,
+          "coverage": 0.8999983083329104
+        },
+        "alpha_0.2": {
+          "threshold": 0.0200428162315373,
+          "coverage": 0.7999990333330916
+        }
+      }
+    },
+    "pred_gene_corr": {
+      "n": 413793,
+      "positive_rate": 0.020297588407730435,
+      "ece_raw": 0.0014164041581981159,
+      "ece_isotonic": 4.464150363060059e-18,
+      "conformal_coverage": {
+        "alpha_0.05": {
+          "threshold": 0.1460375037251661,
+          "coverage": 0.9499991541664552
+        },
+        "alpha_0.1": {
+          "threshold": 0.058412780880521535,
+          "coverage": 0.8999983083329104
+        },
+        "alpha_0.2": {
+          "threshold": 0.019484777192348156,
+          "coverage": 0.7999990333330916
+        }
+      }
+    }
+  },
+  "phase_8e_batch_leakage": {
+    "status": "NOT_RUN",
+    "reason": "Per-cell attention tensors not stored. Re-extraction with per-cell outputs would require ~n_ctrl \u00d7 per-cell forward pass storage (~1 TB at n_ctrl=50). Gene-level features are too few columns (2000 HVG \u00d7 4 features) to meaningfully test donor recovery as in the paper's 0.96\u20130.99 AUROC figure. Recommended follow-up: save per-cell attention at smaller HVG (e.g. 200 genes) to run this audit."
+  },
+  "phase_8a_detectability": {
+    "n_perturbations": 207,
+    "pearson_auroc_vs_log_out_deg": 0.009787263994728807,
+    "pearson_auroc_vs_n_de_targets": -0.44490105808749636,
+    "mean_auroc_low_deg_tfs_lt3": 0.8217165406693442,
+    "n_low_deg_tfs_lt3": 201,
+    "mean_auroc_high_deg_tfs_ge30": 0.8290836807848834,
+    "n_high_deg_tfs_ge30": 2
+  }
+}

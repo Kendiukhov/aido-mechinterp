@@ -1,0 +1,61 @@
+{
+  "residualization": {
+    "r2_attention_ols": 0.4089954298697398,
+    "r2_attention_gbdt": 0.4607911484820306,
+    "r2_correlation_ols": 0.015817314066740827,
+    "r2_correlation_gbdt": 0.018747823770952122,
+    "auc_attention_raw": 0.7409604770358995,
+    "auc_attention_residual": 0.5606790280236666,
+    "auc_correlation_raw": 0.5023220002876624,
+    "auc_correlation_residual": 0.49385421583177264,
+    "fraction_signal_retained_attention": 0.2518214969114058,
+    "fraction_signal_retained_correlation": -2.646762879781758
+  },
+  "label_shuffle_null": {
+    "label_shuffle_n": 1000,
+    "attention": {
+      "observed_auc": 0.7409604770358995,
+      "null_z": 20.437322159578688
+    },
+    "correlation": {
+      "observed_auc": 0.5023220002876624,
+      "null_z": 0.21170747051235947
+    }
+  },
+  "propensity_matched_attention": {
+    "ok": true,
+    "n_matched": 1761,
+    "positive_rate_matched": 0.34128336172629187,
+    "smd_before": {
+      "mean_expression": 0.7361963496962611,
+      "variance": 1.3420970892161899,
+      "one_minus_dropout": 1.1704859192350974
+    },
+    "smd_after": {
+      "mean_expression": 0.06756507502406349,
+      "variance": 0.18771361528155245,
+      "one_minus_dropout": 0.08016760555966108
+    },
+    "auc_gene_only_matched": 0.5258590419719537,
+    "auc_gene_plus_edge_matched": 0.5627116084602546,
+    "delta_matched": 0.03685256648830093
+  },
+  "propensity_matched_correlation": {
+    "ok": true,
+    "n_matched": 1761,
+    "positive_rate_matched": 0.34128336172629187,
+    "smd_before": {
+      "mean_expression": 0.7361963496962611,
+      "variance": 1.3420970892161899,
+      "one_minus_dropout": 1.1704859192350974
+    },
+    "smd_after": {
+      "mean_expression": 0.06756507502406349,
+      "variance": 0.18771361528155245,
+      "one_minus_dropout": 0.08016760555966108
+    },
+    "auc_gene_only_matched": 0.5258590419719537,
+    "auc_gene_plus_edge_matched": 0.5048843784095568,
+    "delta_matched": -0.020974663562396856
+  }
+}

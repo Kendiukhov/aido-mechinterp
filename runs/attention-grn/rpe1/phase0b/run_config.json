@@ -1,0 +1,16 @@
+{
+  "args": {
+    "phase0_dir": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/runs/attention-grn/rpe1/phase0_rpe1",
+    "dataset_path": "/Volumes/Crucial X6/MacBook/biomechinterp/biodyn-nmi-paper/results/round13_non_k562_replication/data/ReplogleWeissman2022_rpe1.h5ad",
+    "cell_line": "rpe1",
+    "n_ctrl": 50,
+    "device": "mps",
+    "out": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/runs/attention-grn/rpe1/phase0b"
+  },
+  "n_layers": 18,
+  "n_heads": 20,
+  "head_dim": 32,
+  "n_hvg": 2000,
+  "n_cells": 50,
+  "forward_seconds": 3199.9538111686707
+}

@@ -1,0 +1,86 @@
+{
+  "n_perturbations": 207,
+  "primary_attention_layer": 16,
+  "mean_auroc": {
+    "attention_layer_mean": 0.8209272826420292,
+    "correlation": 0.576951828421712,
+    "variance": 0.9584921406047754,
+    "mean_expression": 0.9459874830354674,
+    "one_minus_dropout": 0.9108833074826739,
+    "tf_out_degree": 0.5264131564829234
+  },
+  "paired_wilcoxon": [
+    {
+      "label": "variance - correlation",
+      "n": 207,
+      "mean_a": 0.9584921406047754,
+      "mean_b": 0.576951828421712,
+      "delta": 0.3815403121830634,
+      "stat": 0.0,
+      "p": 1.0228484507464192e-35
+    },
+    {
+      "label": "mean_expression - correlation",
+      "n": 207,
+      "mean_a": 0.9459874830354674,
+      "mean_b": 0.576951828421712,
+      "delta": 0.3690356546137554,
+      "stat": 0.0,
+      "p": 1.0228484507464192e-35
+    },
+    {
+      "label": "(1-dropout) - correlation",
+      "n": 207,
+      "mean_a": 0.9108833074826739,
+      "mean_b": 0.576951828421712,
+      "delta": 0.3339314790609619,
+      "stat": 0.0,
+      "p": 1.0228484507464192e-35
+    },
+    {
+      "label": "tf_out_degree - correlation",
+      "n": 207,
+      "mean_a": 0.5264131564829234,
+      "mean_b": 0.576951828421712,
+      "delta": -0.05053867193878858,
+      "stat": 6390.0,
+      "p": 3.993912210427035e-07
+    },
+    {
+      "label": "variance - attention_primary_layer",
+      "n": 207,
+      "mean_a": 0.9584921406047754,
+      "mean_b": 0.8209272826420292,
+      "delta": 0.1375648579627462,
+      "stat": 6.0,
+      "p": 1.1161271203017326e-35
+    },
+    {
+      "label": "mean_expression - attention_primary_layer",
+      "n": 207,
+      "mean_a": 0.9459874830354674,
+      "mean_b": 0.8209272826420292,
+      "delta": 0.12506020039343824,
+      "stat": 41.0,
+      "p": 1.8552176813461393e-35
+    },
+    {
+      "label": "(1-dropout) - attention_primary_layer",
+      "n": 207,
+      "mean_a": 0.9108833074826739,
+      "mean_b": 0.8209272826420292,
+      "delta": 0.08995602484064469,
+      "stat": 361.0,
+      "p": 1.791137026979695e-33
+    },
+    {
+      "label": "attention_primary_layer - correlation",
+      "n": 207,
+      "mean_a": 0.8209272826420292,
+      "mean_b": 0.576951828421712,
+      "delta": 0.2439754542203172,
+      "stat": 56.0,
+      "p": 2.3054470485655526e-35
+    }
+  ]
+}

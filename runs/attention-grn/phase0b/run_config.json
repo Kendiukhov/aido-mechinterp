@@ -1,0 +1,16 @@
+{
+  "args": {
+    "phase0_dir": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/runs/attention-grn/phase0",
+    "dataset_path": "/Volumes/Crucial X6/MacBook/biomechinterp/biodyn-nmi-paper/src/02_cssi_method/crispri_validation/data/replogle_concat.h5ad",
+    "cell_line": "k562",
+    "n_ctrl": 50,
+    "device": "mps",
+    "out": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/runs/attention-grn/phase0b"
+  },
+  "n_layers": 18,
+  "n_heads": 20,
+  "head_dim": 32,
+  "n_hvg": 2000,
+  "n_cells": 50,
+  "forward_seconds": 2338.410225868225
+}

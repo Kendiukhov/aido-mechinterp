@@ -1,0 +1,49 @@
+{
+  "n_perts_evaluated": 207,
+  "best_attention_layer": 16,
+  "best_vw_layer": 0,
+  "per_pert_mean_auroc": {
+    "attention_best_layer": 0.8209272826420292,
+    "vw_best_layer": 0.5990165156643283,
+    "correlation": 0.576951828421712
+  },
+  "paired_wilcoxon_best_layer": {
+    "attention_vs_vw": {
+      "label": "attention - vw",
+      "n": 207,
+      "mean_x": 0.8209272826420292,
+      "mean_y": 0.5990165156643283,
+      "delta": 0.22191076697770085,
+      "p": 1.4082657480408426e-35
+    },
+    "vw_vs_correlation": {
+      "label": "vw - correlation",
+      "n": 207,
+      "mean_x": 0.5990165156643283,
+      "mean_y": 0.576951828421712,
+      "delta": 0.022064687242616343,
+      "p": 0.1622050355320972
+    },
+    "attention_vs_correlation": {
+      "label": "attention - correlation",
+      "n": 207,
+      "mean_x": 0.8209272826420292,
+      "mean_y": 0.576951828421712,
+      "delta": 0.2439754542203172,
+      "p": 2.3054470485655526e-35
+    }
+  },
+  "global_trrust_auroc": {
+    "attention_best_layer": {
+      "layer": 16,
+      "auroc": 0.775569177352297
+    },
+    "vw_best_layer": {
+      "layer": 0,
+      "auroc": 0.5838228013007213
+    },
+    "correlation": {
+      "auroc": 0.46703094654065086
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "primary_layer": 8,
+  "n_perts": 35,
+  "k_ablate": 5,
+  "top_heads_at_primary": [
+    10,
+    12,
+    7,
+    19,
+    1
+  ],
+  "bottom_heads_at_primary": [
+    13,
+    3,
+    17,
+    15,
+    8
+  ],
+  "entropy_matched_at_primary": [
+    15,
+    14,
+    5,
+    6,
+    18
+  ],
+  "baseline_mean_auroc": 0.7089224524139156,
+  "comparisons_vs_baseline": {
+    "ablate_top_5_trrust": {
+      "n": 35,
+      "mean_cond": 0.6391164655033031,
+      "mean_baseline": 0.7089224524139156,
+      "delta": -0.06980598691061246,
+      "stat": 10.0,
+      "p": 2.5029294192790985e-09
+    },
+    "ablate_bottom_5": {
+      "n": 35,
+      "mean_cond": 0.7211882443056052,
+      "mean_baseline": 0.7089224524139156,
+      "delta": 0.012265791891689637,
+      "stat": 196.0,
+      "p": 0.051460869144648314
+    },
+    "ablate_entropy_matched_5": {
+      "n": 35,
+      "mean_cond": 0.7272028823960996,
+      "mean_baseline": 0.7089224524139156,
+      "delta": 0.018280429982184043,
+      "stat": 165.0,
+      "p": 0.013024709420278668
+    },
+    "ablate_random_5_seed0": {
+      "n": 35,
+      "mean_cond": 0.6645827971034176,
+      "mean_baseline": 0.7089224524139156,
+      "delta": -0.044339655310497994,
+      "stat": 51.0,
+      "p": 2.0406441763043404e-06
+    },
+    "ablate_random_5_seed1": {
+      "n": 35,
+      "mean_cond": 0.7130623019883446,
+      "mean_baseline": 0.7089224524139156,
+      "delta": 0.004139849574429033,
+      "stat": 313.5,
+      "p": 0.980398974004948
+    },
+    "ablate_random_5_seed2": {
+      "n": 35,
+      "mean_cond": 0.7334570368510329,
+      "mean_baseline": 0.7089224524139156,
+      "delta": 0.024534584437117313,
+      "stat": 133.0,
+      "p": 0.0022214456694200635
+    }
+  },
+  "criterion_d_i_top_vs_random": {
+    "top_delta": -0.06980598691061246,
+    "random_deltas": [
+      -0.044339655310497994,
+      0.004139849574429033,
+      0.024534584437117313
+    ],
+    "top_is_larger_in_magnitude": true
+  }
+}

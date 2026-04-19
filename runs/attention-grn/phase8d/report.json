@@ -1,0 +1,18 @@
+{
+  "dataset": "/Volumes/Crucial X6/MacBook/biomechinterp/biodyn-work/single_cell_mechinterp/data/raw/tabula_sapiens_immune_subset_20000.h5ad",
+  "n_cells_used": 5000,
+  "n_trrust_pairs_total": 9396,
+  "n_trrust_pairs_with_both_genes_in_data": 9285,
+  "n_pairs_direction_known": 5016,
+  "n_pairs_callable_direction_known": 1688,
+  "fraction_consistent_overall": 0.5319905213270142,
+  "fraction_consistent_direction_known": 0.5319905213270142,
+  "fraction_consistent_activation": 0.5837275307473982,
+  "fraction_consistent_repression": 0.44532488114104596,
+  "binomial_test_vs_0.5_direction_known": {
+    "n_consistent": 898,
+    "n_total": 1688,
+    "proportion": 0.5319905213270142,
+    "p": 0.00918518039558924
+  }
+}

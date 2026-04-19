@@ -1,0 +1,16 @@
+{
+  "n_trrust_in_hvg": 121,
+  "n_cells": 50,
+  "n_leiden_strata": 1,
+  "strata_sizes": [
+    50
+  ],
+  "pre_specified_attention_layer": 15,
+  "best_attention_auroc_on_dlpfc": 0.6501914993758879,
+  "cssi_max_auroc_corr": 0.5330788160928841,
+  "pooled_auroc_corr": 0.5330788160928841,
+  "cssi_top_k_f1_k20": 0.0037002775208140617,
+  "pooled_top_k_f1_k20": 0.0037002775208140617,
+  "cssi_improvement_ratio": 1.0,
+  "note": "CSSI applied to Spearman correlation (per-cell available), not to attention (only cell-averaged available). True CSSI on attention would require per-cell extraction."
+}

@@ -1,0 +1,20 @@
+{
+  "args": {
+    "n_ctrl": 50,
+    "n_hvg": 2000,
+    "cell_line": "k562",
+    "seed": 0,
+    "device": "mps",
+    "out": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/runs/attention-grn/phase0",
+    "limit_cells": null
+  },
+  "n_layers": 18,
+  "n_heads": 20,
+  "hidden_size": 640,
+  "max_position_embeddings": 19264,
+  "n_hvg": 2000,
+  "n_cells_forward": 50,
+  "forward_seconds": 4247.7277200222015,
+  "ckpt": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/checkpoints/AIDO.Cell-100M-HF",
+  "dataset": "/Volumes/Crucial X6/MacBook/biomechinterp/biodyn-nmi-paper/src/02_cssi_method/crispri_validation/data/replogle_concat.h5ad"
+}

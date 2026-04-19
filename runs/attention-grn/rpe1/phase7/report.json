@@ -1,0 +1,88 @@
+{
+  "n_layers": 18,
+  "peak_layer_per_reference": [
+    {
+      "reference": "BEeline_yeast_GSD",
+      "layer": 15,
+      "n_pairs_in_grid": 2,
+      "auroc_attn": 0.9823862411931206,
+      "auroc_corr": 0.5723894111947055
+    },
+    {
+      "reference": "DoRothEA_ABC",
+      "layer": 16,
+      "n_pairs_in_grid": 766,
+      "auroc_attn": 0.6866611465560408,
+      "auroc_corr": 0.5037083622401417
+    },
+    {
+      "reference": "DoRothEA_A_only",
+      "layer": 15,
+      "n_pairs_in_grid": 245,
+      "auroc_attn": 0.7306990532761967,
+      "auroc_corr": 0.4683166889890374
+    },
+    {
+      "reference": "OmniPath_interactions",
+      "layer": 16,
+      "n_pairs_in_grid": 2192,
+      "auroc_attn": 0.6464422356325354,
+      "auroc_corr": 0.5914979908077218
+    },
+    {
+      "reference": "OmniPath_intercell_cocategory",
+      "layer": 16,
+      "n_pairs_in_grid": 798,
+      "auroc_attn": 0.6954714226139747,
+      "auroc_corr": 0.48265236621472907
+    },
+    {
+      "reference": "TRRUST",
+      "layer": 16,
+      "n_pairs_in_grid": 288,
+      "auroc_attn": 0.775569177352297,
+      "auroc_corr": 0.46703094654065086
+    }
+  ],
+  "partial_residualisation_at_L16": {
+    "TRRUST": {
+      "raw_auroc": 0.775569177352297,
+      "residual_auroc": 0.7757022147087647,
+      "fraction_retained": 1.0004827729927777
+    },
+    "DoRothEA_ABC": {
+      "raw_auroc": 0.6866611465560408,
+      "residual_auroc": 0.686588588274707,
+      "fraction_retained": 0.9996112834262914
+    },
+    "DoRothEA_A_only": {
+      "raw_auroc": 0.7263566832243983,
+      "residual_auroc": 0.726508057802214,
+      "fraction_retained": 1.000668743576109
+    },
+    "OmniPath_interactions": {
+      "raw_auroc": 0.6464422356325354,
+      "residual_auroc": 0.6449309388059254,
+      "fraction_retained": 0.9896799115358887
+    },
+    "OmniPath_intercell_cocategory": {
+      "raw_auroc": 0.6954714226139747,
+      "residual_auroc": 0.6957722562831737,
+      "fraction_retained": 1.0015390161138449
+    },
+    "BEeline_yeast_GSD": {
+      "raw_auroc": 0.9276394638197318,
+      "residual_auroc": 0.9288273394136697,
+      "fraction_retained": 1.0027777501714354
+    }
+  },
+  "ppi_peak_layer": {
+    "OmniPath_interactions": 16,
+    "OmniPath_intercell_cocategory": 16
+  },
+  "regulatory_peak_layer": {
+    "TRRUST": 16,
+    "DoRothEA_ABC": 16,
+    "DoRothEA_A_only": 15
+  }
+}

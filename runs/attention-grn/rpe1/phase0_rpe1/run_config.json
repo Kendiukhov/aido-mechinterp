@@ -1,0 +1,14 @@
+{
+  "args": {
+    "n_ctrl": 50,
+    "n_hvg": 2000,
+    "seed": 0,
+    "device": "mps",
+    "out": "/Volumes/Crucial X6/MacBook/Code/biomi_automation/projects/aido-cell-100m/runs/attention-grn/rpe1"
+  },
+  "n_layers": 18,
+  "n_heads": 20,
+  "n_hvg": 2000,
+  "forward_seconds": 2226.5661499500275,
+  "dataset": "/Volumes/Crucial X6/MacBook/biomechinterp/biodyn-nmi-paper/results/round13_non_k562_replication/data/ReplogleWeissman2022_rpe1.h5ad"
+}

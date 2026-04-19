@@ -1,0 +1,18 @@
+# Large binary artefacts (attention tensors, expressions, etc.)
+*.npy
+*.npz
+*.parquet
+*.h5ad
+
+# Checkpoints (model weights)
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+*.egg
+
+# macOS
+.DS_Store
+._*

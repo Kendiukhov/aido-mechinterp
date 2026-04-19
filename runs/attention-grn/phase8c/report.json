@@ -1,0 +1,9 @@
+{
+  "n_common_tfs": 5,
+  "spearman_rho": 0.7999999999999999,
+  "spearman_p": 0.10408803866182788,
+  "sign_agreement_vs_0.5": 1.0,
+  "top_n": 2,
+  "top_n_overlap": 1,
+  "top_n_fold_enrichment": 1.25
+}
